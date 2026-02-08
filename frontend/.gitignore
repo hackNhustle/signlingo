@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Media (Cloudinary used)
+videos/
+
+# Env
+.env
